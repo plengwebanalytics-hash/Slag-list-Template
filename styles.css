@@ -46,10 +46,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .import-button { cursor: pointer; }
 .page-wrap { width: min(1054px, 100%); margin: 0 auto; padding: 38px 42px 25px; }
 .page-heading { display: flex; align-items: end; justify-content: space-between; margin: 0 0 25px; }
-.eyebrow, .section-kicker { display: flex; align-items: center; gap: 8px; color: #75867d; font-size: 9px; font-weight: 700; letter-spacing: 1.25px; }
+.eyebrow, .section-kicker { display: flex; align-items: center; gap: 8px; color: #555564; font-size: 12px; font-weight: 800; letter-spacing: 1.25px; }
 .eyebrow-line { width: 18px; height: 1px; background: var(--orange); }
 h1, h2, h3, p { margin-top: 0; }
-h1 { margin: 8px 0 4px; color: #20342f; font-family: var(--font-display); font-size: 34px; font-weight: 800; letter-spacing: -1.6px; line-height: 1.2; }
+h1 { margin: 8px 0 4px; color: #20342f; font-family: var(--font-display); font-size: 48px; font-weight: 800; letter-spacing: -1.6px; line-height: 1.2; }
 .heading-dot { color: var(--orange); }.page-subtitle { margin: 0; color: #78827c; font-size: 12px; }
 .text-button { display: inline-flex; align-items: center; gap: 6px; padding: 7px 2px; border: 0; background: transparent; color: var(--cover-navy); cursor: pointer; font-size: 11px; font-weight: 600; }
 .text-button:hover { color: #101024; text-decoration: underline; text-underline-offset: 3px; }
@@ -72,11 +72,11 @@ h1 { margin: 8px 0 4px; color: #20342f; font-family: var(--font-display); font-s
 .cover-editor { padding: 19px 23px 23px; }
 .panel-topline { display: flex; justify-content: space-between; align-items: center; }
 .section-number { color: #bd8751; }
-.required-note { color: #9ba39e; font-size: 9px; }.required-star { color: #c78045; }
-.cover-fields h2 { margin: 17px 0 4px; font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -.4px; }
-.section-description { margin: 0; color: #818a84; font-size: 10px; line-height: 1.6; }
+.required-note { color: #62626e; font-size: 12px; }.required-star { color: #c78045; }
+.cover-fields h2 { margin: 17px 0 4px; font-family: var(--font-display); font-size: 26px; font-weight: 800; letter-spacing: -.4px; }
+.section-description { margin: 0; color: #62626e; font-size: 14px; line-height: 1.6; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 15px; margin-top: 17px; }
-.field { display: grid; gap: 5px; color: #55645b; font-size: 10px; font-weight: 600; }
+.field { display: grid; gap: 5px; color: #333343; font-size: 14px; font-weight: 700; }
 .field-wide { grid-column: span 2; }
 .field input, .snag-card textarea, .snag-card select, .comment-input { width: 100%; min-width: 0; border: 1px solid #e2e2e8; border-radius: 4px; background: #fff; color: var(--ink); font-size: 11px; font-weight: 400; transition: border-color .15s, box-shadow .15s; }
 .field input { height: 33px; padding: 0 10px; }
@@ -85,7 +85,7 @@ input::placeholder, textarea::placeholder { color: #a6aea8; opacity: 1; }
 
 .snags-section { margin-top: 32px; }
 .section-heading-row { display: flex; justify-content: space-between; align-items: end; margin-bottom: 15px; }
-.section-heading-row h2, .comments-heading h2 { margin: 8px 0 4px; font-family: var(--font-display); font-size: 20px; font-weight: 750; letter-spacing: -.6px; }
+.section-heading-row h2, .comments-heading h2 { margin: 8px 0 4px; font-family: var(--font-display); font-size: 30px; font-weight: 800; letter-spacing: -.6px; }
 .heading-count { margin-left: 4px; padding: 3px 7px; border-radius: 10px; background: #f0f0f4; color: #555562; font-family: var(--font-body); font-size: 9px; font-weight: 700; letter-spacing: 0; vertical-align: 3px; }
 .add-item-button { margin-bottom: 2px; }
 .plus-icon { font-size: 15px; font-weight: 400; line-height: 0; }
@@ -112,15 +112,15 @@ input::placeholder, textarea::placeholder { color: #a6aea8; opacity: 1; }
 .photo-hint { color: #a0a9a2; font-size: 8px; }
 .empty-state { padding: 28px 20px 24px; border: 1px dashed #d9d9e1; border-radius: 6px; background: #fff; text-align: center; }
 .empty-icon { width: 34px; height: 34px; display: grid; place-items: center; margin: 0 auto 10px; border-radius: 50%; background: #f1f1f5; color: var(--cover-navy); font-size: 19px; }
-.empty-state h3 { margin: 0 0 5px; font-family: var(--font-display); font-size: 13px; font-weight: 700; }
-.empty-state p { margin: 0 0 8px; color: #838d86; font-size: 10px; }
+.empty-state h3 { margin: 0 0 5px; font-family: var(--font-display); font-size: 18px; font-weight: 800; }
+.empty-state p { margin: 0 0 8px; color: #62626e; font-size: 14px; }
 .empty-state[hidden] { display: none; }
 .list-footer { display: flex; align-items: center; gap: 6px; padding-top: 11px; color: #89938c; font-size: 9px; }
 .footer-check { color: #528260; font-size: 12px; }
 
 .comments-section { margin-top: 29px; padding: 18px 22px 20px; }
 .comments-heading { display: flex; align-items: center; justify-content: space-between; margin-top: 15px; }
-.comments-heading h2 { margin-top: 0; font-size: 17px; }
+.comments-heading h2 { margin-top: 0; font-size: 28px; font-weight: 800; }
 .comments-list { display: grid; gap: 7px; margin-top: 15px; }
 .comment-row { display: grid; grid-template-columns: 17px 1fr 24px; gap: 8px; align-items: center; }
 .comment-bullet { color: #c18b57; font-size: 11px; }
@@ -167,10 +167,10 @@ input::placeholder, textarea::placeholder { color: #a6aea8; opacity: 1; }
 }
 @media (max-width: 560px) {
   .topbar { height: 56px; padding: 0 12px; }.breadcrumb { min-width: 0; font-size: 10px; }.breadcrumb span, .crumb-slash { display: none; }.top-actions { gap: 4px; }.save-status { margin: 0 2px 0 0; font-size: 0; }.save-dot { width: 8px; height: 8px; }.button { width: 40px; min-width: 40px; min-height: 40px; padding: 0; font-size: 16px; }.button-quiet span, .import-button span, .button-label { display: none; }.page-wrap { padding: 20px 14px 22px; }
-  .page-heading { align-items: flex-start; gap: 8px; }.page-heading h1 { font-size: 30px; }.page-subtitle { max-width: 255px; font-size: 12px; }.sample-button { margin-top: 20px; font-size: 0; }.sample-button span { display: none; }
+  .page-heading { align-items: flex-start; gap: 8px; }  .page-heading h1 { font-size: 38px; }.page-subtitle { max-width: 255px; font-size: 12px; }.sample-button { margin-top: 20px; font-size: 0; }.sample-button span { display: none; }
   .cover-editor { padding: 16px 14px; }.cover-preview { aspect-ratio: 1.18; }.cover-logo-band { gap: 13px; padding: 12px; }.pleng-logo { gap: 5px; }.pleng-emblem { width: 17%; min-width: 0; max-width: 72px; }.mpesa-wordmark { width: 66%; min-width: 0; max-width: 210px; }.cover-project-band strong { font-size: clamp(18px, 5vw, 25px); }.cover-project-band span:first-of-type { font-size: clamp(14px, 3.8vw, 20px); }.cover-project-band span:last-of-type { font-size: clamp(9px, 2.4vw, 12px); }.cover-title-band span { font-size: clamp(17px, 4.7vw, 25px); }.cover-title-band strong { font-size: clamp(10px, 2.8vw, 13px); }.form-grid { grid-template-columns: 1fr; gap: 10px; }.field-wide { grid-column: auto; }
-  .section-heading-row { align-items: center; gap: 8px; }.section-heading-row h2 { font-size: 18px; }.section-heading-row .section-description { max-width: 230px; }.add-item-button { min-width: 44px; min-height: 44px; width: auto; padding: 0 11px; font-size: 12px; }
-  .snag-card { padding: 11px; }.comments-section { padding: 15px; }.comments-heading { align-items: flex-start; gap: 8px; }.comments-heading h2 { font-size: 16px; }.comments-heading .section-description { max-width: 240px; }.comments-heading .text-button { min-height: 44px; white-space: nowrap; }.comments-section { margin-top: 20px; }.report-cover { margin-top: 20px; }.page-footer { font-size: 8px; }
+  .section-heading-row { align-items: center; gap: 8px; }.section-heading-row h2 { font-size: 26px; }.section-heading-row .section-description { max-width: 230px; }.add-item-button { min-width: 44px; min-height: 44px; width: auto; padding: 0 11px; font-size: 12px; }
+  .snag-card { padding: 11px; }.comments-section { padding: 15px; }.comments-heading { align-items: flex-start; gap: 8px; }.comments-heading h2 { font-size: 24px; }.comments-heading .section-description { max-width: 240px; }.comments-heading .text-button { min-height: 44px; white-space: nowrap; }.comments-section { margin-top: 20px; }.report-cover { margin-top: 20px; }.page-footer { font-size: 8px; }
 }
 
 @media print {
