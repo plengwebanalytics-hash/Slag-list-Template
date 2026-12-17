@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Pleng Limited — Snag list builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail" aria-label="Report navigation">
+      <a class="brand" href="#" aria-label="Pleng Limited">
+        <img class="brand-logo" src="assets/pleng-logo.png" alt="Pleng Limited">
+      </a>
+      <div class="rail-label">YOUR WORKSPACE</div>
+      <nav class="rail-nav">
+        <a class="nav-link" href="#report-details"><span class="nav-icon">▤</span> Report builder</a>
+        <a class="nav-link active" href="#snag-list" aria-current="location"><span class="nav-icon">☷</span> Snag items <span id="nav-item-count" class="nav-count">0</span></a>
+        <a class="nav-link" href="#additional-comments"><span class="nav-icon">▧</span> Comments</a>
+      </nav>
+      <div class="rail-footer"><span class="online-dot"></span> Saved on this device</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Projects</span><span class="crumb-slash">/</span><strong>New snag list</strong></div>
+        <div class="top-actions">
+          <span id="save-status" class="save-status" role="status" aria-live="polite"><span class="save-dot"></span> Draft saved</span>
+          <button class="button button-quiet" id="backup-button" type="button" title="Download a backup of this report">↧ <span>Export data</span></button>
+          <label class="button button-quiet import-button" for="import-file" title="Open a report backup">↥ <span>Import</span></label>
+          <input id="import-file" type="file" accept="application/json,.json" hidden>
+          <button class="button button-primary" id="print-button" type="button" aria-label="Print report"><span aria-hidden="true">▧</span> <span class="button-label">Print report</span></button>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> PROJECT DOCUMENTATION</div>
+            <h1>Snag list <span class="heading-dot">.</span></h1>
+            <p class="page-subtitle">A clear record of what needs attention before handover.</p>
+          </div>
+          <button class="text-button sample-button" id="sample-button" type="button">↻ <span>Load sample list</span></button>
+        </section>
+
+        <section class="report-cover panel" id="report-details" aria-labelledby="details-title">
+          <div class="cover-preview" aria-label="Report cover preview">
+            <div class="cover-logo-band">
+              <div class="pleng-logo">
+                <img class="pleng-emblem" src="assets/pleng-logo.png" alt="Pleng Limited">
+              </div>
+              <img class="mpesa-wordmark" src="assets/mpesa-foundation.jpg" alt="M-Pesa Foundation">
+            </div>
+            <div class="cover-project-band">
+              <strong id="cover-project-name">PROJECT NAME</strong>
+              <span id="cover-facility-type">Health Centre</span>
+              <span id="cover-visit-type">Pre-Handover Site Visit</span>
+            </div>
+            <div class="cover-title-band">
+              <span>SNAG LIST</span>
+              <strong id="cover-report-date">DECEMBER 2026</strong>
+            </div>
+          </div>
+          <div class="cover-editor">
+            <div class="panel-topline">
+              <div class="section-kicker"><span class="section-number">01</span><span>REPORT DETAILS</span></div>
+              <span class="required-note"><span class="required-star">*</span> Required fields</span>
+            </div>
+            <div class="cover-fields">
+              <h2 id="details-title">Set the scene.</h2>
+              <p class="section-description">Start with the project and visit details for your report cover.</p>
+              <div class="form-grid">
+                <label class="field">
+                  <span>Project name <span class="required-star">*</span></span>
+                  <input id="project-name" name="projectName" type="text" placeholder="e.g. Mutithi" autocomplete="organization">
+                </label>
+                <label class="field">
+                  <span>Facility / project subtitle</span>
+                  <input id="facility-type" name="facilityType" type="text" placeholder="e.g. Health Centre">
+                </label>
+                <label class="field">
+                  <span>Visit type</span>
+                  <input id="visit-type" name="visitType" type="text" placeholder="e.g. Pre-Handover Site Visit">
+                </label>
+                <label class="field">
+                  <span>Report date</span>
+                  <input id="report-date" name="reportDate" type="date">
+                </label>
+                <label class="field">
+                  <span>Prepared by</span>
+                  <input id="prepared-by" name="preparedBy" type="text" placeholder="Your name or organisation">
+                </label>
+                <label class="field">
+                  <span>Client / organisation</span>
+                  <input id="client-name" name="clientName" type="text" placeholder="Optional">
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="snags-section" id="snag-list" aria-labelledby="snags-title">
+          <div class="section-heading-row">
+            <div>
+              <div class="section-kicker"><span class="section-number">02</span><span>WALK-THROUGH NOTES</span></div>
+              <h2 id="snags-title">Snag items <span id="heading-item-count" class="heading-count">0</span></h2>
+              <p class="section-description">Add each issue, attach photo evidence, and note the action required.</p>
+            </div>
+            <button class="button button-primary add-item-button" id="add-item-button" type="button"><span class="plus-icon">＋</span> Add snag item</button>
+          </div>
+          <div class="table-head" aria-hidden="true">
+            <span class="column-number">ITEM</span>
+            <span class="column-description">DESCRIPTION</span>
+            <span class="column-status">STATUS</span>
+            <span class="column-action">ACTION</span>
+            <span class="column-remove"></span>
+          </div>
+          <div id="snag-items" class="snag-items" aria-live="polite"></div>
+          <div id="empty-state" class="empty-state">
+            <div class="empty-icon" aria-hidden="true">＋</div>
+            <h3>Your walk-through starts here.</h3>
+            <p>Add your first snag item, or load the sample list to see how the report works.</p>
+            <button class="text-button" id="empty-add-button" type="button">＋ Add your first item</button>
+          </div>
+          <div class="list-footer"><span class="footer-check">✓</span> Items are numbered automatically as you build your list.</div>
+        </section>
+
+        <section class="comments-section panel" id="additional-comments" aria-labelledby="comments-title">
+          <div class="panel-topline">
+            <div class="section-kicker"><span class="section-number">03</span><span>WRAP-UP</span></div>
+          </div>
+          <div class="comments-heading">
+            <div>
+              <h2 id="comments-title">Additional comments</h2>
+              <p class="section-description">Capture general observations that don't belong to a specific item.</p>
+            </div>
+            <button class="text-button" id="add-comment-button" type="button">＋ Add comment</button>
+          </div>
+          <div id="comments-list" class="comments-list"></div>
+        </section>
+
+        <footer class="page-footer">
+          <span>PLENG LIMITED <span class="footer-divider">/</span> SITE REPORT</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <template id="snag-item-template">
+    <article class="snag-card">
+      <div class="item-index"></div>
+      <div class="item-description">
+        <label class="sr-only description-label">Snag description</label>
+        <textarea class="snag-description" rows="2" placeholder="Describe the issue or defect…"></textarea>
+        <div class="print-text snag-description-print" aria-hidden="true"></div>
+        <div class="photo-strip"></div>
+        <div class="photo-tools">
+          <label class="photo-button"><span aria-hidden="true">＋</span> Add photos<input class="photo-input" type="file" accept="image/*" multiple hidden></label>
+          <span class="photo-hint">JPG or PNG · multiple photos okay</span>
+        </div>
+      </div>
+      <div class="item-status">
+        <label class="sr-only status-label">Status</label>
+        <select class="status-select">
+          <option value="Outstanding">Outstanding</option>
+          <option value="In progress">In progress</option>
+          <option value="Resolved">Resolved</option>
+        </select>
+      </div>
+      <div class="item-action">
+        <label class="sr-only action-label">Action required</label>
+        <textarea class="snag-action" rows="2" placeholder="What needs to be done?"></textarea>
+        <div class="print-text snag-action-print" aria-hidden="true"></div>
+      </div>
+      <button class="remove-item" type="button" aria-label="Remove snag item" title="Remove item">×</button>
+    </article>
+  </template>
+  <template id="comment-template">
+    <div class="comment-row">
+      <span class="comment-bullet" aria-hidden="true">✳</span>
+      <label class="sr-only comment-label">Additional comment</label>
+      <input class="comment-input" type="text" placeholder="Add a general observation…">
+      <div class="print-text comment-print" aria-hidden="true"></div>
+      <button class="remove-comment" type="button" aria-label="Remove comment" title="Remove comment">×</button>
+    </div>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>
